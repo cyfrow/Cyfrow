@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cyfrow Solutions — Overview</title>
+  <style>
+    :root { --bg:#0f172a; --card:#111827; --text:#e5e7eb; --muted:#9ca3af; --accent:#22c55e; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:linear-gradient(180deg,#0b1220, #0f172a 40%, #0b1220); color:var(--text); }
+    .wrap { max-width: 900px; margin: 48px auto; padding: 0 20px; }
+    .card {
+      background: radial-gradient(1200px 600px at -10% -10%, rgba(34,197,94,.08), transparent 60%),
+                  linear-gradient(0deg, rgba(255,255,255,.03), rgba(255,255,255,.03)) ,
+                  var(--card);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    .header { display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+    .logo {
+      width:56px; height:56px; display:grid; place-items:center; border-radius:14px;
+      background: conic-gradient(from 90deg at 50% 50%, #22c55e, #06b6d4, #8b5cf6, #22c55e);
+      color:#0b1220; font-weight:800; font-size:22px; border:2px solid rgba(255,255,255,.5);
+    }
+    h1 { margin:0; font-size: clamp(1.4rem, 2.2vw + .6rem, 2rem); letter-spacing:.3px; }
+    .tagline { color:var(--muted); margin:6px 0 0; }
+    .grid { display:grid; grid-template-columns: 1fr; gap:18px; margin-top: 22px; }
+    @media (min-width: 750px){ .grid { grid-template-columns: 1.2fr .8fr; } }
+    .pill { display:inline-block; padding:6px 10px; border:1px solid rgba(255,255,255,.12); border-radius:999px; font-size:.85rem; color:var(--muted); }
+    ul { margin:12px 0 0 18px; line-height:1.65; }
+    .cta { display:flex; gap:12px; margin-top:20px; flex-wrap:wrap; }
+    .btn {
+      appearance:none; border:none; cursor:pointer; padding:10px 14px; border-radius:12px; font-weight:600;
+      background: var(--accent); color:#06210f; box-shadow: 0 6px 18px rgba(34,197,94,.35);
+    }
+    .btn.outline {
+      background:transparent; color:var(--text); border:1px solid rgba(255,255,255,.18);
+      box-shadow:none;
+    }
+    .meta { margin-top:18px; font-size:.92rem; color:var(--muted); }
+    a { color: var(--text); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" aria-labelledby="title">
+      <div class="header">
+        <div class="logo" aria-hidden="true">CS</div>
+        <div>
+          <h1 id="title">Cyfrow Solutions</h1>
+          <p class="tagline">SEO-first digital marketing to grow traffic, rankings, and revenue.</p>
+        </div>
+        <span class="pill">Results-driven • Transparent • Tailored</span>
+      </div>
+
+      <div class="grid">
+        <div>
+          <h2 style="margin:14px 0 6px;">What we do</h2>
+          <p>
+            Cyfrow Solutions helps businesses improve their online visibility with search-focused strategy,
+            clean website experiences, and content that converts. Our approach blends technical excellence
+            with clear communication and measurable outcomes.
+          </p>
+
+          <h3 style="margin:16px 0 6px;">Core services</h3>
+          <ul>
+            <li>SEO Strategy: keyword research, on-page optimization, technical SEO, and audits</li>
+            <li>Content & Outreach: content planning, copywriting, and ethical link building</li>
+            <li>Web Experience: fast, mobile-friendly sites (landing pages, WordPress, ecommerce)</li>
+            <li>Local Growth: Google Business Profile, citations, and review strategy</li>
+            <li>Analytics: goal tracking, dashboards, and ongoing performance tuning</li>
+          </ul>
+
+          <div class="cta">
+            <a class="btn" href="#" aria-label="Start a project with Cyfrow Solutions">Start a Project</a>
+            <a class="btn outline" href="#" aria-label="See case studies from Cyfrow Solutions">View Case Studies</a>
+          </div>
+        </div>
+
+        <aside>
+          <h2 style="margin:14px 0 6px;">Highlights</h2>
+          <ul>
+            <li>Search-first methodology focused on ROI</li>
+            <li>Clear roadmaps, frequent updates, and transparent metrics</li>
+            <li>Flexible engagement: audits, sprints, or ongoing retainers</li>
+          </ul>
+
+          <div class="meta">
+            <strong>Contact</strong><br />
+            Email: <a href="mailto:hello@cyfrow.example">hello@cyfrow.example</a><br />
+            Web: <a href="#" rel="noopener">cyfrow.example</a><br />
+            HQ: Texas, USA
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
